@@ -1,5 +1,12 @@
-# powerbi-albiceleste-football-analytics
-Interactive Power BI sports analytics dashboard exploring Argentina's 2022 FIFA World Cup-winning squad through attacking and defensive performance analysis, player benchmarking, squad demographics and dynamic head-to-head comparisons.
+# Albiceleste Analytics — Argentina's Road to Glory
+### 2022 FIFA World Cup | Player Performance & Squad Intelligence
+
+## Project Overview
+Albiceleste Analytics is an interactive sports business intelligence project examining Argentina's performance during its successful 2022 FIFA World Cup campaign.
+
+Developed using Microsoft Power BI, Power Query and DAX, the project evaluates individual player contributions, attacking and defensive performance, squad composition and player involvement.
+
+The solution includes six analytical dashboard pages, dynamic player comparisons, positional benchmarks, interactive filtering and individual player drill-through functionality.
 | Order | Section | Visual content |
 |---:|---|---|
 | 01 | Project title and badges | Technology badges |
